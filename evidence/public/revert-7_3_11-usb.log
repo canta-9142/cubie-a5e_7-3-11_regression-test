@@ -1,0 +1,517 @@
+7.3.11
+init=/nix/store/y5zlb982mr0z8djw8vyziyflq6122aac-nixos-system-cubiea5e-regression-sd-card-27.05.20261216.23bf328/init cubie_regression=revert-7_3_11 root=fstab loglevel=4 lsm=landlock,yama,bpf
+{"dtb":"allwinner/sun55i-a527-cubie-a5e.dtb","patches":["revert-e7876aaca263bc59982821b2c60f5239976888e5"],"source":{"sha256":"sha256-gROyLUDzuXEoPhNOXGZrOtfzh02cHpu8A1bKP/bPxl4=","url":"https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz"},"variant":"revert-7_3_11","version":"7.3.11"}/dev/sda2 ext4
+          0         67          4          0
+         69          4          0         71
+          4          0         73          4
+          0         75          4          0
+         77          4          0         79
+          4          0         81          4
+          0         83          4          0
+         85          4          0        140
+          4
+0
+            CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7
+  12:      13355       7149       6255       6047       7135       4770       5744       6109  GICv3              27 Level     arch_timer
+  15:          0          0          0          0          0          0          0          0  GICv3              48 Level     sun6i-spi
+  16:          0          0          0          0          0          0          0          0  GICv3             189 Level     7090000.rtc
+  17:          0          0          0          0          0          0          0          0  GICv3              23 Level     arm-pmu
+  84:        296          0          0          0          0          0          0          0  GICv3             196 Level     mv64xxx_i2c
+  85:          1          0          0          0          0          0          0          0  sunxi-nmi           0 Level     axp717_irq_chip, axp313a_irq_chip
+ 309:          1          0          0          0          0          0          0          0  sunxi_pio_edge    166 Edge      4020000.mmc cd
+ 463:       2047          0          0          0          0          0          0          0  GICv3              34 Level     ttyS0
+ 464:          0          0          0          0          0          0          0          0  GICv3              78 Level     end0
+ 465:        913          0          0          0          0          0          0          0  GICv3              79 Level     end1
+ 466:          0          0          0          0          0          0          0          0  GICv3              72 Level     sunxi-mmc
+ 467:          0          0          0          0          0          0          0          0  GICv3              62 Level     ehci_hcd:usb3
+ 468:      20592          0          0          0          0          0          0          0  GICv3              64 Level     ehci_hcd:usb1
+ 469:          0          0          0          0          0          0          0          0  GICv3              63 Level     ohci_hcd:usb4
+ 470:          0          0          0          0          0          0          0          0  GICv3              65 Level     ohci_hcd:usb2
+ 471:          0          0          0          0          0          0          0          0  GICv3              61 Level     musb-hdrc.2.auto
+ 472:          0          0          0          0          0          0          0          0  GICv3              82 Level     3002000.dma-controller
+ 473:          0          0          0          0          0          0          0          0  GICv3             151 Level     panfrost-gpu
+ 474:          0          0          0          0          0          0          0          0  GICv3             150 Level     panfrost-mmu
+ 475:          0          0          0          0          0          0          0          0  GICv3             149 Level     panfrost-job
+ 476:          0          0          0          0          0          0          0          0  GICv3             229 Level     7121000.dma-controller
+ 477:          0          0          0          0          0          0          0          0  GICv3             231 Level     7122000.npu
+IPI0:        293        390        415        430        406        391        392        315  Rescheduling interrupts
+IPI1:       6420      15051       8307       6184       6561       5350       5526       6597  Function call interrupts
+IPI2:          0          0          0          0          0          0          0          0  CPU stop interrupts
+IPI3:          0          0          0          0          0          0          0          0  CPU stop NMIs
+IPI4:          0          0          0          0          0          0          0          0  Timer broadcast interrupts
+IPI5:         35         20         22         27         30         50         47         40  IRQ work interrupts
+IPI6:          0          0          0          0          0          0          0          0  CPU backtrace interrupts
+IPI7:          0          0          0          0          0          0          0          0  KGDB roundup interrupts
+ Err:          0
+[    4.662667] cubiea5e-regression kernel: Booting Linux on physical CPU 0x0000000000 [0x412fd050]
+[    4.662904] cubiea5e-regression kernel: Linux version 7.3.11 (nixbld@localhost) (aarch64-unknown-linux-gnu-gcc (GCC) 16.2.0, GNU ld (GNU Binutils) 2.46) #1-NixOS SMP PREEMPT Wed Dec 23 09:45:48 UTC 2026
+[    4.662978] cubiea5e-regression kernel: KASLR disabled due to lack of seed
+[    4.663048] cubiea5e-regression kernel: Machine model: Radxa Cubie A5E
+[    4.663107] cubiea5e-regression kernel: efi: UEFI not found.
+[    4.663168] cubiea5e-regression kernel: OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[    4.663237] cubiea5e-regression kernel: NUMA: Faking a node at [mem 0x0000000040000000-0x00000000bfffffff]
+[    4.663283] cubiea5e-regression kernel: NODE_DATA(0) allocated [mem 0xbfbd0940-0xbfbd303f]
+[    4.663330] cubiea5e-regression kernel: cma: Reserved 32 MiB at 0x00000000bda00000
+[    4.663389] cubiea5e-regression kernel: psci: probing for conduit method from DT.
+[    4.663447] cubiea5e-regression kernel: psci: PSCIv1.1 detected in firmware.
+[    4.663494] cubiea5e-regression kernel: psci: Using standard PSCI v0.2 function IDs
+[    4.663540] cubiea5e-regression kernel: psci: MIGRATE_INFO_TYPE not supported.
+[    4.663586] cubiea5e-regression kernel: psci: SMC Calling Convention v1.2
+[    4.663658] cubiea5e-regression kernel: Zone ranges:
+[    4.663705] cubiea5e-regression kernel:   DMA      [mem 0x0000000040000000-0x00000000bfffffff]
+[    4.663761] cubiea5e-regression kernel:   DMA32    empty
+[    4.663807] cubiea5e-regression kernel:   Normal   empty
+[    4.663865] cubiea5e-regression kernel: Movable zone start for each node
+[    4.663911] cubiea5e-regression kernel: Early memory node ranges
+[    4.663956] cubiea5e-regression kernel:   node   0: [mem 0x0000000040000000-0x00000000bfffffff]
+[    4.664036] cubiea5e-regression kernel: Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+[    4.664086] cubiea5e-regression kernel: percpu: Embedded 26 pages/cpu s68632 r8192 d29672 u106496
+[    4.664132] cubiea5e-regression kernel: pcpu-alloc: s68632 r8192 d29672 u106496 alloc=26*4096
+[    4.664205] cubiea5e-regression kernel: pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7
+[    4.664253] cubiea5e-regression kernel: Detected VIPT I-cache on CPU0
+[    4.664298] cubiea5e-regression kernel: CPU features: detected: GICv3 CPU interface
+[    4.664344] cubiea5e-regression kernel: CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    4.664404] cubiea5e-regression kernel: alternatives: applying boot alternatives
+[    4.664454] cubiea5e-regression kernel: Kernel command line: init=/nix/store/y5zlb982mr0z8djw8vyziyflq6122aac-nixos-system-cubiea5e-regression-sd-card-27.05.20261216.23bf328/init cubie_regression=revert-7_3_11 root=fstab loglevel=4 lsm=landlock,yama,bpf
+[    4.664504] cubiea5e-regression kernel: Unknown kernel command line parameters "cubie_regression=revert-7_3_11", will be passed to user space.
+[    4.664561] cubiea5e-regression kernel: printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    4.664621] cubiea5e-regression kernel: Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    4.664668] cubiea5e-regression kernel: Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    4.664714] cubiea5e-regression kernel: software IO TLB: SWIOTLB bounce buffer size adjusted to 2MB
+[    4.664760] cubiea5e-regression kernel: software IO TLB: area num 8.
+[    4.664820] cubiea5e-regression kernel: software IO TLB: mapped [mem 0x00000000bb500000-0x00000000bb700000] (2MB)
+[    4.664879] cubiea5e-regression kernel: Fallback order for Node 0: 0
+[    4.664934] cubiea5e-regression kernel: Built 1 zonelists, mobility grouping on.  Total pages: 524288
+[    4.664986] cubiea5e-regression kernel: Policy zone: DMA
+[    4.665058] cubiea5e-regression kernel: mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    4.665118] cubiea5e-regression kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    4.665178] cubiea5e-regression kernel: rcu: Preemptible hierarchical RCU implementation.
+[    4.665227] cubiea5e-regression kernel: rcu:         RCU event tracing is enabled.
+[    4.665274] cubiea5e-regression kernel: rcu:         RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=8.
+[    4.665335] cubiea5e-regression kernel:         Trampoline variant of Tasks RCU enabled.
+[    4.665383] cubiea5e-regression kernel:         Tracing variant of Tasks RCU enabled.
+[    4.665430] cubiea5e-regression kernel: rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    4.665476] cubiea5e-regression kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=8
+[    4.665533] cubiea5e-regression kernel: RCU Tasks: Setting shift to 3 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=8.
+[    4.665580] cubiea5e-regression kernel: NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    4.665625] cubiea5e-regression kernel: GIC: enabling workaround for GICv3: non-coherent attribute
+[    4.665670] cubiea5e-regression kernel: GICv3: 256 SPIs implemented
+[    4.665715] cubiea5e-regression kernel: GICv3: 0 Extended SPIs implemented
+[    4.665760] cubiea5e-regression kernel: Root IRQ handler: gic_handle_irq
+[    4.665805] cubiea5e-regression kernel: GICv3: GICv3 features: 16 PPIs
+[    4.665850] cubiea5e-regression kernel: GICv3: GICD_CTLR.DS=0, SCR_EL3.FIQ=0
+[    4.665911] cubiea5e-regression kernel: GICv3: CPU0: found redistributor 0 region 0:0x0000000003460000
+[    4.665958] cubiea5e-regression kernel: ITS [mem 0x03440000-0x0345ffff]
+[    4.666003] cubiea5e-regression kernel: GIC: enabling workaround for ITS: non-coherent attribute
+[    4.666065] cubiea5e-regression kernel: ITS@0x0000000003440000: allocated 8192 Devices @42cb0000 (indirect, esz 8, psz 64K, shr 0)
+[    4.666113] cubiea5e-regression kernel: ITS@0x0000000003440000: allocated 32768 Interrupt Collections @42cc0000 (flat, esz 2, psz 64K, shr 0)
+[    4.666158] cubiea5e-regression kernel: ITS: using cache flushing for cmd queue
+[    4.666218] cubiea5e-regression kernel: GICv3: using LPI property table @0x0000000042cd0000
+[    4.666264] cubiea5e-regression kernel: GIC: using cache flushing for LPI property table
+[    4.666310] cubiea5e-regression kernel: GICv3: CPU0: using allocated LPI pending table @0x0000000042ce0000
+[    4.666369] cubiea5e-regression kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    4.666417] cubiea5e-regression kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    4.666462] cubiea5e-regression kernel: arch_timer: cp15 timer running at 24.00MHz (virt).
+[    4.666509] cubiea5e-regression kernel: clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[    4.666555] cubiea5e-regression kernel: sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[    4.666601] cubiea5e-regression kernel: Console: colour dummy device 80x25
+[    4.666667] cubiea5e-regression kernel: printk: legacy console [tty0] enabled
+[    4.666719] cubiea5e-regression kernel: Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=96000)
+[    4.666769] cubiea5e-regression kernel: pid_max: default: 32768 minimum: 301
+[    4.666818] cubiea5e-regression kernel: VFS: Disk quotas dquot_6.6.0
+[    4.666869] cubiea5e-regression kernel: VFS: Dquot-cache hash table entries: 512 (4096 bytes)
+[    4.666931] cubiea5e-regression kernel: Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    4.666982] cubiea5e-regression kernel: Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    4.667032] cubiea5e-regression kernel: VFS: Finished mounting rootfs on nullfs
+[    4.667082] cubiea5e-regression kernel: rcu: Hierarchical SRCU implementation.
+[    4.667134] cubiea5e-regression kernel: rcu:         Max phase no-delay instances is 1000.
+[    4.667184] cubiea5e-regression kernel: Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    4.667234] cubiea5e-regression kernel: EFI services will not be available.
+[    4.667285] cubiea5e-regression kernel: smp: Bringing up secondary CPUs ...
+[    4.667334] cubiea5e-regression kernel: Detected VIPT I-cache on CPU1
+[    4.667396] cubiea5e-regression kernel: GICv3: CPU1: found redistributor 100 region 0:0x0000000003480000
+[    4.667447] cubiea5e-regression kernel: GICv3: CPU1: using allocated LPI pending table @0x0000000042cf0000
+[    4.667498] cubiea5e-regression kernel: CPU1: Booted secondary processor 0x0000000100 [0x412fd050]
+[    4.667548] cubiea5e-regression kernel: Detected VIPT I-cache on CPU2
+[    4.667597] cubiea5e-regression kernel: GICv3: CPU2: found redistributor 200 region 0:0x00000000034a0000
+[    4.667648] cubiea5e-regression kernel: GICv3: CPU2: using allocated LPI pending table @0x0000000042d00000
+[    4.667698] cubiea5e-regression kernel: CPU2: Booted secondary processor 0x0000000200 [0x412fd050]
+[    4.667747] cubiea5e-regression kernel: Detected VIPT I-cache on CPU3
+[    4.667796] cubiea5e-regression kernel: GICv3: CPU3: found redistributor 300 region 0:0x00000000034c0000
+[    4.667857] cubiea5e-regression kernel: GICv3: CPU3: using allocated LPI pending table @0x0000000042d10000
+[    4.667923] cubiea5e-regression kernel: CPU3: Booted secondary processor 0x0000000300 [0x412fd050]
+[    4.667974] cubiea5e-regression kernel: Detected VIPT I-cache on CPU4
+[    4.668056] cubiea5e-regression kernel: GICv3: CPU4: found redistributor 400 region 0:0x00000000034e0000
+[    4.668108] cubiea5e-regression kernel: GICv3: CPU4: using allocated LPI pending table @0x0000000042d20000
+[    4.668159] cubiea5e-regression kernel: CPU4: Booted secondary processor 0x0000000400 [0x412fd050]
+[    4.668208] cubiea5e-regression kernel: Detected VIPT I-cache on CPU5
+[    4.668287] cubiea5e-regression kernel: GICv3: CPU5: found redistributor 500 region 0:0x0000000003500000
+[    4.668339] cubiea5e-regression kernel: GICv3: CPU5: using allocated LPI pending table @0x0000000042d30000
+[    4.668404] cubiea5e-regression kernel: CPU5: Booted secondary processor 0x0000000500 [0x412fd050]
+[    4.668455] cubiea5e-regression kernel: Detected VIPT I-cache on CPU6
+[    4.668505] cubiea5e-regression kernel: GICv3: CPU6: found redistributor 600 region 0:0x0000000003520000
+[    4.668556] cubiea5e-regression kernel: GICv3: CPU6: using allocated LPI pending table @0x0000000042d40000
+[    4.668606] cubiea5e-regression kernel: CPU6: Booted secondary processor 0x0000000600 [0x412fd050]
+[    4.668655] cubiea5e-regression kernel: Detected VIPT I-cache on CPU7
+[    4.668705] cubiea5e-regression kernel: GICv3: CPU7: found redistributor 700 region 0:0x0000000003540000
+[    4.668755] cubiea5e-regression kernel: GICv3: CPU7: using allocated LPI pending table @0x0000000042d50000
+[    4.668805] cubiea5e-regression kernel: CPU7: Booted secondary processor 0x0000000700 [0x412fd050]
+[    4.668866] cubiea5e-regression kernel: smp: Brought up 1 node, 8 CPUs
+[    4.668917] cubiea5e-regression kernel: SMP: Total of 8 processors activated.
+[    4.668967] cubiea5e-regression kernel: CPU: All CPU(s) started at EL1
+[    4.669017] cubiea5e-regression kernel: CPU features: detected: 32-bit EL0 Support
+[    4.669069] cubiea5e-regression kernel: CPU features: detected: 32-bit EL1 Support
+[    4.669146] cubiea5e-regression kernel: CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[    4.669199] cubiea5e-regression kernel: CPU features: detected: Common not Private translations
+[    4.669249] cubiea5e-regression kernel: CPU features: detected: CRC32 instructions
+[    4.669300] cubiea5e-regression kernel: CPU features: detected: RCpc load-acquire (LDAPR)
+[    4.669349] cubiea5e-regression kernel: CPU features: detected: LSE atomic instructions
+[    4.669410] cubiea5e-regression kernel: CPU features: detected: Privileged Access Never
+[    4.669461] cubiea5e-regression kernel: CPU features: detected: PMUv3
+[    4.669512] cubiea5e-regression kernel: CPU features: detected: RAS Extension Support
+[    4.669562] cubiea5e-regression kernel: CPU features: detected: XNX
+[    4.669612] cubiea5e-regression kernel: CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    4.669663] cubiea5e-regression kernel: alternatives: applying system-wide alternatives
+[    4.669728] cubiea5e-regression kernel: Memory: 1951952K/2097152K available (17664K kernel code, 5586K rwdata, 14280K rodata, 3520K init, 696K bss, 107328K reserved, 32768K cma-reserved)
+[    4.669780] cubiea5e-regression kernel: devtmpfs: initialized
+[    4.669830] cubiea5e-regression kernel: posixtimers hash table entries: 4096 (order: 4, 65536 bytes, linear)
+[    4.669881] cubiea5e-regression kernel: futex hash table entries: 2048 (131072 bytes on 1 NUMA nodes, total 128 KiB, linear).
+[    4.669931] cubiea5e-regression kernel: 22256 pages in range for non-PLT usage
+[    4.669980] cubiea5e-regression kernel: 513776 pages in range for PLT usage
+[    4.670030] cubiea5e-regression kernel: DMI: not present or invalid.
+[    4.670079] cubiea5e-regression kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    4.670130] cubiea5e-regression kernel: DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    4.670193] cubiea5e-regression kernel: audit: initializing netlink subsys (disabled)
+[    4.670244] cubiea5e-regression kernel: audit: type=2000 audit(0.032:1): state=initialized audit_enabled=0 res=1
+[    4.670295] cubiea5e-regression kernel: thermal_sys: Registered thermal governor 'step_wise'
+[    4.670346] cubiea5e-regression kernel: thermal_sys: Registered thermal governor 'power_allocator'
+[    4.670395] cubiea5e-regression kernel: cpuidle: using governor menu
+[    4.670445] cubiea5e-regression kernel: hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    4.670495] cubiea5e-regression kernel: ASID allocator initialised with 65536 entries
+[    4.670545] cubiea5e-regression kernel: Serial: AMBA PL011 UART driver
+[    4.670595] cubiea5e-regression kernel: /soc/clock-controller@7010000: Fixed dependency cycle(s) with /soc/clock-controller@2001000
+[    4.670657] cubiea5e-regression kernel: /soc/rtc@7090000: Fixed dependency cycle(s) with /soc/clock-controller@7010000
+[    4.670710] cubiea5e-regression kernel: /soc/clock-controller@2001000: Fixed dependency cycle(s) with /soc/rtc@7090000
+[    4.670761] cubiea5e-regression kernel: /soc/interrupt-controller@3400000: Fixed dependency cycle(s) with /soc/interrupt-controller@3400000
+[    4.670813] cubiea5e-regression kernel: /soc/clock-controller@7010000: Fixed dependency cycle(s) with /soc/rtc@7090000
+[    4.670865] cubiea5e-regression kernel: /soc/pinctrl@7022000: Fixed dependency cycle(s) with /soc/i2c@7081400/pmic@34/regulators/aldo3
+[    4.670915] cubiea5e-regression kernel: /soc/i2c@7081400: Fixed dependency cycle(s) with /soc/pinctrl@7022000/r-i2c-pins
+[    4.670965] cubiea5e-regression kernel: HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    4.671015] cubiea5e-regression kernel: HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    4.671075] cubiea5e-regression kernel: HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    4.671127] cubiea5e-regression kernel: HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    4.671177] cubiea5e-regression kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    4.671227] cubiea5e-regression kernel: HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    4.671277] cubiea5e-regression kernel: HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    4.671327] cubiea5e-regression kernel: HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    4.671377] cubiea5e-regression kernel: ACPI: Interpreter disabled.
+[    4.671426] cubiea5e-regression kernel: iommu: Default domain type: Translated
+[    4.671477] cubiea5e-regression kernel: iommu: DMA domain TLB invalidation policy: strict mode
+[    4.671538] cubiea5e-regression kernel: SCSI subsystem initialized
+[    4.671589] cubiea5e-regression kernel: libata version 3.00 loaded.
+[    4.671640] cubiea5e-regression kernel: usbcore: registered new interface driver usbfs
+[    4.671691] cubiea5e-regression kernel: usbcore: registered new interface driver hub
+[    4.671740] cubiea5e-regression kernel: usbcore: registered new device driver usb
+[    4.671790] cubiea5e-regression kernel: pps_core: LinuxPPS API ver. 1 registered
+[    4.671841] cubiea5e-regression kernel: pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    4.671890] cubiea5e-regression kernel: PTP clock support registered
+[    4.671939] cubiea5e-regression kernel: EDAC MC: Ver: 3.0.0
+[    4.672000] cubiea5e-regression kernel: scmi_core: SCMI protocol bus registered
+[    4.672088] cubiea5e-regression kernel: FPGA manager framework
+[    4.672141] cubiea5e-regression kernel: clocksource: Switched to clocksource arch_sys_counter
+[    4.672191] cubiea5e-regression kernel: pnp: PnP ACPI: disabled
+[    4.672241] cubiea5e-regression kernel: NET: Registered PF_INET protocol family
+[    4.672291] cubiea5e-regression kernel: IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    4.672342] cubiea5e-regression kernel: tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    4.672392] cubiea5e-regression kernel: TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    4.672442] cubiea5e-regression kernel: TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+[    4.672508] cubiea5e-regression kernel: TCP: Hash tables configured (established 16384 bind 16384)
+[    4.672560] cubiea5e-regression kernel: UDP hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    4.672610] cubiea5e-regression kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    4.672660] cubiea5e-regression kernel: RPC: Registered named UNIX socket transport module.
+[    4.672709] cubiea5e-regression kernel: RPC: Registered udp transport module.
+[    4.672758] cubiea5e-regression kernel: RPC: Registered tcp transport module.
+[    4.672808] cubiea5e-regression kernel: RPC: Registered tcp-with-tls transport module.
+[    4.672858] cubiea5e-regression kernel: RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    4.672907] cubiea5e-regression kernel: Unpacking initramfs...
+[    4.672968] cubiea5e-regression kernel: kvm [1]: HYP mode not available
+[    4.673018] cubiea5e-regression kernel: Initialise system trusted keyrings
+[    4.673070] cubiea5e-regression kernel: workingset: timestamp_bits=42 (anon: 37) max_order=19 bucket_order=0 (anon: 0)
+[    4.673120] cubiea5e-regression kernel: squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    4.673170] cubiea5e-regression kernel: NFS: Registering the id_resolver key type
+[    4.673220] cubiea5e-regression kernel: Key type id_resolver registered
+[    4.673269] cubiea5e-regression kernel: Key type id_legacy registered
+[    4.673320] cubiea5e-regression kernel: nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    4.673371] cubiea5e-regression kernel: nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    4.673432] cubiea5e-regression kernel: Key type asymmetric registered
+[    4.673484] cubiea5e-regression kernel: Asymmetric key parser 'x509' registered
+[    4.673534] cubiea5e-regression kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+[    4.673585] cubiea5e-regression kernel: io scheduler mq-deadline registered
+[    4.673635] cubiea5e-regression kernel: io scheduler kyber registered
+[    4.673685] cubiea5e-regression kernel: io scheduler bfq registered
+[    4.673735] cubiea5e-regression kernel: ledtrig-cpu: registered to indicate activity on CPUs
+[    4.673786] cubiea5e-regression kernel: Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    4.673835] cubiea5e-regression kernel: msm_serial: driver initialized
+[    4.673896] cubiea5e-regression kernel: SuperH (H)SCI(F) driver initialized
+[    4.673947] cubiea5e-regression kernel: STM32 USART driver initialized
+[    4.673997] cubiea5e-regression kernel: loop: module loaded
+[    4.674047] cubiea5e-regression kernel: tun: Universal TUN/TAP device driver, 1.6
+[    4.674097] cubiea5e-regression kernel: VFIO - User Level meta-driver version: 0.3
+[    4.674147] cubiea5e-regression kernel: usbcore: registered new interface driver usb-storage
+[    4.675171] cubiea5e-regression kernel: sun6i-rtc 7090000.rtc: registered as rtc0
+[    4.676074] cubiea5e-regression kernel: sun6i-rtc 7090000.rtc: setting system clock to 1970-01-02T00:00:13 UTC (86413)
+[    4.676185] cubiea5e-regression kernel: i2c_dev: i2c /dev entries driver
+[    4.676239] cubiea5e-regression kernel: SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[    4.676292] cubiea5e-regression kernel: usbcore: registered new interface driver usbhid
+[    4.676342] cubiea5e-regression kernel: usbhid: USB HID core driver
+[    4.676394] cubiea5e-regression kernel: hw perfevents: enabled with armv8_cortex_a55 PMU driver, 7 (0,8000003f) counters available
+[    4.676444] cubiea5e-regression kernel: NET: Registered PF_INET6 protocol family
+[    4.676494] cubiea5e-regression kernel: Segment Routing with IPv6
+[    4.676543] cubiea5e-regression kernel: In-situ OAM (IOAM) with IPv6
+[    4.676609] cubiea5e-regression kernel: NET: Registered PF_PACKET protocol family
+[    4.676661] cubiea5e-regression kernel: Key type dns_resolver registered
+[    4.676712] cubiea5e-regression kernel: registered taskstats version 1
+[    4.676763] cubiea5e-regression kernel: Loading compiled-in X.509 certificates
+[    4.676815] cubiea5e-regression kernel: Demotion targets for Node 0: null
+[    4.677772] cubiea5e-regression kernel: gpio gpiochip0: Static allocation of GPIO base is deprecated, use dynamic allocation.
+[    4.678622] cubiea5e-regression kernel: sun55i-a523-r-pinctrl 7022000.pinctrl: initialized sunXi PIO driver
+[    4.679442] cubiea5e-regression kernel: sun55i-a523-r-pinctrl 7022000.pinctrl: supply vcc-pl not found, using dummy regulator
+[    4.680434] cubiea5e-regression kernel: axp20x-i2c 0-0034: AXP20x variant AXP717 found
+[    4.681365] cubiea5e-regression kernel: platform axp717-adc: DMA mask not set
+[    4.682347] cubiea5e-regression kernel: platform axp20x-usb-power-supply: DMA mask not set
+[    4.683220] cubiea5e-regression kernel: axp20x-i2c 0-0034: AXP20X driver loaded
+[    4.684138] cubiea5e-regression kernel: axp20x-i2c 0-0036: AXP20x variant AXP323 found
+[    4.685033] cubiea5e-regression kernel: axp20x-i2c 0-0036: AXP20X driver loaded
+[    4.685914] cubiea5e-regression kernel: gpio gpiochip1: Static allocation of GPIO base is deprecated, use dynamic allocation.
+[    4.686730] cubiea5e-regression kernel: sun55i-a523-pinctrl 2000000.pinctrl: initialized sunXi PIO driver
+[    4.686809] cubiea5e-regression kernel: 2500000.serial: ttyS0 MMIO32:0x0000000002500000 (irq = 463, base_baud = 1500000) is a 16550A
+[    4.686862] cubiea5e-regression kernel: printk: console [ttyS0] enabled
+[    4.687777] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: IRQ eth_wake_irq not found
+[    4.688873] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: IRQ sfty not found
+[    4.689734] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: PTP uses main clock
+[    4.690579] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: No HW DMA feature register supported
+[    4.691441] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: RX Checksum Offload Engine supported
+[    4.692319] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: COE Type 2
+[    4.693168] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: TX Checksum insertion supported
+[    4.694034] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: Normal descriptors
+[    4.694912] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: Chain mode enabled
+[    4.695782] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet: device MAC address [redacted MAC]
+[    4.695858] cubiea5e-regression kernel: Freeing initrd memory: 21964K
+[    4.696795] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: IRQ eth_wake_irq not found
+[    4.697691] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: IRQ sfty not found
+[    4.698569] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: PTP uses main clock
+[    4.699428] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: User ID: 0x20, Synopsys ID: 0x52
+[    4.700339] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet:         DWMAC4/5
+[    4.701284] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: DMA HW capability register supported
+[    4.702252] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: Active PHY interface: RGMII (1)
+[    4.703163] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: RX Checksum Offload Engine supported
+[    4.704051] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: TX Checksum insertion supported
+[    4.704913] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: Enable RX Mitigation via HW Watchdog Timer
+[    4.705764] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: device MAC address [redacted MAC]
+[    4.706621] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: Enabled RFS Flow TC (entries=10)
+[    4.707478] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet: Using 32/40 bits DMA host/device width
+[    4.708424] cubiea5e-regression kernel: sunxi-mmc 4020000.mmc: Got CD GPIO
+[    4.709373] cubiea5e-regression kernel: phy phy-4100400.phy.0: Changing dr_mode to 1
+[    4.710262] cubiea5e-regression kernel: ehci-platform 4200000.usb: EHCI Host Controller
+[    4.711163] cubiea5e-regression kernel: ehci-platform 4200000.usb: new USB bus registered, assigned bus number 1
+[    4.712156] cubiea5e-regression kernel: ehci-platform 4200000.usb: irq 468, io mem 0x04200000
+[    4.713041] cubiea5e-regression kernel: ohci-platform 4200400.usb: Generic Platform OHCI controller
+[    4.713920] cubiea5e-regression kernel: ohci-platform 4200400.usb: new USB bus registered, assigned bus number 2
+[    4.714771] cubiea5e-regression kernel: ohci-platform 4200400.usb: irq 470, io mem 0x04200400
+[    4.715587] cubiea5e-regression kernel: usb_phy_generic usb_phy_generic.1.auto: dummy supplies not allowed for exclusive requests (id=vbus)
+[    4.716487] cubiea5e-regression kernel: ehci-platform 4200000.usb: USB 2.0 started, EHCI 1.00
+[    4.717572] cubiea5e-regression kernel: hub 1-0:1.0: USB hub found
+[    4.718524] cubiea5e-regression kernel: hub 1-0:1.0: 1 port detected
+[    4.719376] cubiea5e-regression kernel: sunxi-mmc 4020000.mmc: initialized, max. request size: 2048 KB, uses new timings mode
+[    4.720424] cubiea5e-regression kernel: hub 2-0:1.0: USB hub found
+[    4.721405] cubiea5e-regression kernel: hub 2-0:1.0: 1 port detected
+[    4.722384] cubiea5e-regression kernel: usb 1-1: new high-speed USB device number 2 using ehci-platform
+[    4.723341] cubiea5e-regression kernel: usb-storage 1-1:1.0: USB Mass Storage device detected
+[    4.724337] cubiea5e-regression kernel: scsi host0: usb-storage 1-1:1.0
+[    4.725192] cubiea5e-regression kernel: ehci-platform 4101000.usb: EHCI Host Controller
+[    4.726025] cubiea5e-regression kernel: ehci-platform 4101000.usb: new USB bus registered, assigned bus number 3
+[    4.726883] cubiea5e-regression kernel: ehci-platform 4101000.usb: irq 467, io mem 0x04101000
+[    4.727707] cubiea5e-regression kernel: ehci-platform 4101000.usb: USB 2.0 started, EHCI 1.00
+[    4.728718] cubiea5e-regression kernel: hub 3-0:1.0: USB hub found
+[    4.729668] cubiea5e-regression kernel: hub 3-0:1.0: 1 port detected
+[    4.729744] cubiea5e-regression kernel: clk: Disabling unused clocks
+[    4.729799] cubiea5e-regression kernel: PM: genpd: Disabling unused power domains
+[    4.730614] cubiea5e-regression kernel: ohci-platform 4101400.usb: Generic Platform OHCI controller
+[    4.731463] cubiea5e-regression kernel: ohci-platform 4101400.usb: new USB bus registered, assigned bus number 4
+[    4.732320] cubiea5e-regression kernel: ohci-platform 4101400.usb: irq 469, io mem 0x04101400
+[    4.733329] cubiea5e-regression kernel: hub 4-0:1.0: USB hub found
+[    4.734280] cubiea5e-regression kernel: hub 4-0:1.0: 1 port detected
+[    4.734357] cubiea5e-regression kernel: Freeing unused kernel memory: 3520K
+[    4.734412] cubiea5e-regression kernel: Run /init as init process
+[    4.734465] cubiea5e-regression kernel:   with arguments:
+[    4.734517] cubiea5e-regression kernel:     /init
+[    4.734588] cubiea5e-regression kernel:   with environment:
+[    4.734641] cubiea5e-regression kernel:     HOME=/
+[    4.734691] cubiea5e-regression kernel:     TERM=linux
+[    4.734741] cubiea5e-regression kernel:     cubie_regression=revert-7_3_11
+[    4.734800] cubiea5e-regression systemd[1]: System time advanced to built-in epoch: Thu 2026-11-05 13:25:20 UTC
+[    4.734867] cubiea5e-regression systemd[1]: Successfully made /usr/ read-only.
+[    4.735816] cubiea5e-regression kernel: scsi 0:0:0:0: Direct-Access     BUFFALO  USB Flash Disk   1.00 PQ: 0 ANSI: 6
+[    4.736821] cubiea5e-regression kernel: sd 0:0:0:0: [sda] 60628992 512-byte logical blocks: (31.0 GB/28.9 GiB)
+[    4.737785] cubiea5e-regression kernel: sd 0:0:0:0: [sda] Write Protect is off
+[    4.738725] cubiea5e-regression kernel: sd 0:0:0:0: [sda] Mode Sense: 45 00 00 00
+[    4.739761] cubiea5e-regression kernel: sd 0:0:0:0: [sda] Write cache: disabled, read cache: enabled, doesn't support DPO or FUA
+[    4.739837] cubiea5e-regression kernel:  sda: sda1 sda2
+[    4.740811] cubiea5e-regression kernel: sd 0:0:0:0: [sda] Attached SCSI removable disk
+[    4.740902] cubiea5e-regression systemd[1]: systemd 262.2 running in system mode (+PAM +AUDIT -SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK -BTF -XKBCOMMON +UTMP +LIBARCHIVE)
+[    4.740965] cubiea5e-regression systemd[1]: Detected architecture arm64.
+[    4.741039] cubiea5e-regression systemd[1]: Running in initrd.
+[    4.741099] cubiea5e-regression systemd[1]: Initializing machine ID from random generator.
+[    4.741163] cubiea5e-regression systemd[1]: Hostname set to <cubiea5e-regression>.
+[    4.741221] cubiea5e-regression systemd[1]: bpf-restrict-fs: BPF LSM hook not enabled in the kernel, BPF LSM not supported.
+[    4.741279] cubiea5e-regression systemd[1]: Queued start job for default target Initrd Default Target.
+[    4.741338] cubiea5e-regression systemd[1]: Created slice Slice /system/modprobe.
+[    4.741396] cubiea5e-regression systemd[1]: Started Dispatch Password Requests to Console Directory Watch.
+[    4.741454] cubiea5e-regression systemd[1]: Expecting device /dev/disk/by-label/CUBIE_TEST...
+[    4.741512] cubiea5e-regression systemd[1]: Reached target Path Units.
+[    4.741582] cubiea5e-regression systemd[1]: Reached target Slice Units.
+[    4.741645] cubiea5e-regression systemd[1]: Reached target Swaps.
+[    4.741703] cubiea5e-regression systemd[1]: Reached target Timer Units.
+[    4.741760] cubiea5e-regression systemd[1]: Listening on D-Bus System Message Bus Socket.
+[    4.741817] cubiea5e-regression systemd[1]: Listening on Journal Socket (/dev/log).
+[    4.741875] cubiea5e-regression systemd[1]: Listening on Journal Sockets.
+[    4.741931] cubiea5e-regression systemd[1]: Listening on udev Kernel Socket.
+[    4.741989] cubiea5e-regression systemd[1]: Listening on udev Varlink Socket.
+[    4.742059] cubiea5e-regression systemd[1]: Reached target Socket Units.
+[    4.742119] cubiea5e-regression systemd[1]: Create List of Static Device Nodes skipped, unmet condition check ConditionFileNotEmpty=/lib/modules/7.3.11/modules.devname
+[    4.742179] cubiea5e-regression systemd[1]: Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+[    4.742237] cubiea5e-regression systemd[1]: Mounting Kernel Configuration File System...
+[    4.742294] cubiea5e-regression systemd[1]: Starting Journal Service...
+[    4.742351] cubiea5e-regression systemd[1]: Starting Load Kernel Modules...
+[    4.742409] cubiea5e-regression systemd[1]: Starting Create Static Device Nodes in /dev gracefully...
+[    4.742466] cubiea5e-regression systemd[1]: Starting Coldplug All udev Devices...
+[    4.742524] cubiea5e-regression systemd[1]: Mounted Kernel Configuration File System.
+[    4.742593] cubiea5e-regression systemd[1]: Finished Load Kernel Modules.
+[    4.742653] cubiea5e-regression systemd[1]: Finished Create Static Device Nodes in /dev gracefully.
+[    4.742710] cubiea5e-regression systemd[1]: Starting Apply Kernel Variables...
+[    4.742876] cubiea5e-regression systemd-journald[128]: Collecting audit messages is disabled.
+[    4.743022] cubiea5e-regression systemd[1]: Starting Create Static Device Nodes in /dev...
+[    4.743082] cubiea5e-regression systemd[1]: Finished Apply Kernel Variables.
+[    4.743140] cubiea5e-regression systemd[1]: Finished Create Static Device Nodes in /dev.
+[    4.752033] cubiea5e-regression systemd[1]: Started Journal Service.
+[    7.242746] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet end1: renamed from eth1
+[    7.243987] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet end0: renamed from eth0
+[    7.796153] cubiea5e-regression kernel: random: crng init done
+[    8.084127] cubiea5e-regression kernel: EXT4-fs (sda2): mounted filesystem 44444444-4444-4444-8888-888888888888 r/w with ordered data mode. Quota mode: none.
+[   16.333231] cubiea5e-regression systemd-journald[128]: Received SIGTERM from PID 1 (systemd).
+[   16.334403] cubiea5e-regression kernel: platform 4025000.spi: deferred probe pending: (reason unknown)
+[   16.335334] cubiea5e-regression kernel: sunxi-pck-600 7060000.power-controller: sync_state() pending due to 1800000.gpu
+[   16.336324] cubiea5e-regression kernel: sun20i-ppu 7001400.power-controller: sync_state() pending due to 7122000.npu
+[   16.336476] cubiea5e-regression systemd[1]: systemd 262.2 running in system mode (+PAM +AUDIT -SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK -BTF -XKBCOMMON +UTMP +LIBARCHIVE)
+[   16.336584] cubiea5e-regression systemd[1]: Detected architecture arm64.
+[   16.336667] cubiea5e-regression systemd[1]: Detected first boot.
+[   16.336754] cubiea5e-regression systemd[1]: Initializing machine ID from random generator.
+[   16.336841] cubiea5e-regression systemd[1]: bpf-restrict-fs: BPF LSM hook not enabled in the kernel, BPF LSM not supported.
+[   16.336927] cubiea5e-regression systemd[1]: Applying preset policy.
+[   16.337018] cubiea5e-regression systemd[1]: Populated /etc with preset unit settings.
+[   16.337091] cubiea5e-regression systemd[1]: initrd-switch-root.service: Deactivated successfully.
+[   16.337178] cubiea5e-regression systemd[1]: Stopped initrd-switch-root.service.
+[   16.337267] cubiea5e-regression systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+[   16.337360] cubiea5e-regression systemd[1]: Created slice Slice /system/getty.
+[   16.337448] cubiea5e-regression systemd[1]: Created slice Slice /system/serial-getty.
+[   16.337533] cubiea5e-regression systemd[1]: Created slice User and Session Slice.
+[   16.337626] cubiea5e-regression systemd[1]: Started Dispatch Password Requests to Console Directory Watch.
+[   16.337704] cubiea5e-regression systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[   16.337776] cubiea5e-regression systemd[1]: Expecting device /dev/ttyS0...
+[   16.337847] cubiea5e-regression systemd[1]: Reached target Local Encrypted Volumes.
+[   16.337934] cubiea5e-regression systemd[1]: Stopped target initrd-fs.target.
+[   16.338021] cubiea5e-regression systemd[1]: Stopped target initrd-root-fs.target.
+[   16.338094] cubiea5e-regression systemd[1]: Stopped target initrd-switch-root.target.
+[   16.338165] cubiea5e-regression systemd[1]: Reached target Virtual Machines and Containers.
+[   16.338260] cubiea5e-regression systemd[1]: Reached target Path Units.
+[   16.338333] cubiea5e-regression systemd[1]: Reached target Remote File Systems.
+[   16.338419] cubiea5e-regression systemd[1]: Reached target Slice Units.
+[   16.338492] cubiea5e-regression systemd[1]: Reached target Swaps.
+[   16.338564] cubiea5e-regression systemd[1]: Listening on Query the User Interactively for a Password.
+[   16.338635] cubiea5e-regression systemd[1]: Listening on Process Core Dump Socket.
+[   16.338710] cubiea5e-regression systemd[1]: Listening on Credential Encryption/Decryption.
+[   16.338795] cubiea5e-regression systemd[1]: Listening on Factory Reset Management.
+[   16.338893] cubiea5e-regression systemd[1]: Listening on Hostname Service Socket.
+[   16.338976] cubiea5e-regression systemd[1]: Starting Journal Log Access Socket...
+[   16.339048] cubiea5e-regression systemd[1]: Listening on Journal Audit Socket.
+[   16.339120] cubiea5e-regression systemd[1]: Listening on Console Output Muting Service Socket.
+[   16.339191] cubiea5e-regression systemd[1]: Listening on Network Management Metrics Varlink Socket.
+[   16.339262] cubiea5e-regression systemd[1]: Listening on Network Management Varlink Socket.
+[   16.339335] cubiea5e-regression systemd[1]: Listening on Network Management Netlink Socket.
+[   16.339427] cubiea5e-regression systemd[1]: Userspace Out-Of-Memory (OOM) Killer Socket skipped, unmet condition check ConditionPathExists=/proc/pressure/memory
+[   16.339505] cubiea5e-regression systemd[1]: Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+[   16.339577] cubiea5e-regression systemd[1]: Listening on Disk Repartitioning Service Socket.
+[   16.339648] cubiea5e-regression systemd[1]: Listening on Resolve Monitor Varlink Socket.
+[   16.339724] cubiea5e-regression systemd[1]: Listening on Resolve Service Varlink Socket.
+[   16.339806] cubiea5e-regression systemd[1]: Listening on udev Varlink Socket.
+[   16.339878] cubiea5e-regression systemd[1]: Mounting Huge Pages File System...
+[   16.339949] cubiea5e-regression systemd[1]: Mounting POSIX Message Queue File System...
+[   16.340045] cubiea5e-regression systemd[1]: Mounting Kernel Debug File System...
+[   16.340122] cubiea5e-regression systemd[1]: Kernel Trace File System skipped, unmet condition check ConditionPathExists=/sys/kernel/tracing
+[   16.340194] cubiea5e-regression systemd[1]: Starting Create List of Static Device Nodes...
+[   16.340270] cubiea5e-regression systemd[1]: Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+[   16.340342] cubiea5e-regression systemd[1]: Mounting Kernel Configuration File System...
+[   16.340426] cubiea5e-regression systemd[1]: Starting Load Kernel Module drm...
+[   16.340502] cubiea5e-regression systemd[1]: Load Kernel Module efi_pstore skipped, unmet condition check ConditionKernelModuleLoaded=!efi_pstore
+[   16.340574] cubiea5e-regression systemd[1]: Starting Load Kernel Module fuse...
+[   16.340649] cubiea5e-regression systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[   16.340721] cubiea5e-regression systemd[1]: Starting Journal Service...
+[   16.340791] cubiea5e-regression systemd[1]: Starting Load Kernel Modules...
+[   16.340864] cubiea5e-regression systemd[1]: Userspace Out-Of-Memory (OOM) Killer skipped, unmet condition check ConditionPathExists=/proc/pressure/memory
+[   16.340936] cubiea5e-regression systemd[1]: Starting Remount Root and Kernel File Systems...
+[   16.341017] cubiea5e-regression kernel: fuse: init (API version 7.46)
+[   16.341087] cubiea5e-regression systemd[1]: Starting Coldplug All udev Devices...
+[   16.341159] cubiea5e-regression systemd[1]: Listening on Journal Log Access Socket.
+[   16.341229] cubiea5e-regression systemd[1]: Mounted Huge Pages File System.
+[   16.341301] cubiea5e-regression systemd[1]: Mounted POSIX Message Queue File System.
+[   16.341372] cubiea5e-regression systemd[1]: Mounted Kernel Debug File System.
+[   16.341443] cubiea5e-regression systemd[1]: Finished Create List of Static Device Nodes.
+[   16.341615] cubiea5e-regression systemd-journald[323]: Collecting audit messages is enabled.
+[   16.341761] cubiea5e-regression kernel: EXT4-fs (sda2): re-mounted 44444444-4444-4444-8888-888888888888.
+[   16.341835] cubiea5e-regression systemd[1]: Mounted Kernel Configuration File System.
+[   16.341907] cubiea5e-regression systemd[1]: modprobe@drm.service: Deactivated successfully.
+[   16.341980] cubiea5e-regression systemd[1]: Finished Load Kernel Module drm.
+[   16.356097] cubiea5e-regression systemd[1]: modprobe@drm.service: Consumed 52ms CPU time over 186ms wall clock time, 2M memory peak, 1.1M read from disk.
+[   16.356242] cubiea5e-regression systemd[1]: Started Journal Service.
+[   17.345328] cubiea5e-regression systemd-journald[323]: Received client request to flush runtime journal.
+[   20.684068] cubiea5e-regression kernel: panfrost 1800000.gpu: clock rate = 432000000
+[   20.685562] cubiea5e-regression kernel: panfrost 1800000.gpu: bus_clock rate = 200000000
+[   20.696066] cubiea5e-regression kernel: panfrost 1800000.gpu: mali-g57 id 0x9091 major 0x0 minor 0x1 status 0x0
+[   20.716551] cubiea5e-regression kernel: panfrost 1800000.gpu: features: 00000000,000019f7, issues: 00000001,80000400
+[   20.721180] cubiea5e-regression kernel: panfrost 1800000.gpu: Features: L2:0x07110206 Shader:0x00000000 Tiler:0x00000809 Mem:0x1 MMU:0x00002830 AS:0xff JS:0x7
+[   20.723784] cubiea5e-regression kernel: panfrost 1800000.gpu: shader_present=0x1 l2_present=0x1
+[   20.725833] cubiea5e-regression kernel: sunxi-wdt 2050000.watchdog: Watchdog enabled (timeout=16 sec, nowayout=0)
+[   20.727002] cubiea5e-regression kernel: panfrost 1800000.gpu: [drm] Using Transparent Hugepage
+[   20.728318] cubiea5e-regression kernel: EXT4-fs (sda2): resizing filesystem from 531278 to 7568896 blocks
+[   20.740128] cubiea5e-regression kernel: [drm] Initialized panfrost 1.7.0 for 1800000.gpu on minor 0
+[   21.100231] cubiea5e-regression kernel: etnaviv etnaviv: bound 7122000.npu (ops gpu_ops [etnaviv])
+[   21.101295] cubiea5e-regression kernel: etnaviv-gpu 7122000.npu: model: GC0, revision: 0
+[   21.102349] cubiea5e-regression kernel: etnaviv-gpu 7122000.npu: Unknown GPU model
+[   21.103358] cubiea5e-regression kernel: [drm] Initialized etnaviv 1.4.0 for etnaviv on minor 1
+[   21.348039] cubiea5e-regression kernel: etnaviv-gpu 7122000.npu: GPU not yet idle, mask: 0x00000000
+[   31.440042] cubiea5e-regression kernel: EXT4-fs (sda2): resized to 3145728 blocks
+[   34.064130] cubiea5e-regression kernel: aldo1: disabling
+[   34.064298] cubiea5e-regression kernel: vcc-mipi-cam: disabling
+[   34.064415] cubiea5e-regression kernel: vcc-pc-and-their-dog: disabling
+[   34.064534] cubiea5e-regression kernel: vcc-mipi-dsi: disabling
+[   59.524760] cubiea5e-regression kernel: EXT4-fs (sda2): resized filesystem to 7568896
+[   85.344080] cubiea5e-regression kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   85.356151] cubiea5e-regression kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   85.356354] cubiea5e-regression kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[   85.368042] cubiea5e-regression kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[   85.369221] cubiea5e-regression kernel: cfg80211: failed to load regulatory.db
+[   85.420101] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet end1: Register MEM_TYPE_PAGE_POOL RxQ-0
+[   85.421485] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet end1: PHY [stmmac-1:01] driver [Generic PHY] (irq=POLL)
+[   85.422601] cubiea5e-regression kernel: dwmac4: Master AXI performs fixed burst length
+[   85.422687] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet end1: No Safety Features support found
+[   85.423698] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet end1: IEEE 1588-2008 Advanced Timestamp supported
+[   85.424805] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet end1: registered PTP clock
+[   85.425829] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet end1: configuring for phy/rgmii-id link mode
+[   85.432034] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet end0: Register MEM_TYPE_PAGE_POOL RxQ-0
+[   85.436034] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet end0: PHY [stmmac-0:01] driver [Generic PHY] (irq=POLL)
+[   85.437300] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet end0: No Safety Features support found
+[   85.438341] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet end0: No MAC Management Counters available
+[   85.439371] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet end0: PTP not supported
+[   85.440435] cubiea5e-regression kernel: dwmac-sun8i 4500000.ethernet end0: configuring for phy/rgmii-id link mode
+[   89.504054] cubiea5e-regression kernel: dwmac-sun55i 4510000.ethernet end1: Link is Up - 1Gbps/Full - flow control rx/tx
+[  274.513086] cubiea5e-regression systemd-journald[323]: Received client request to sync journal (with offlining).

@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "vanilla-7_3_10",
+    "derivation": "/nix/store/8h93d1mrpd1lyvd98km25d2f47wlr224-linux-aarch64-unknown-linux-gnu-7.3.10.drv",
+    "config": "/nix/store/k58h21s5f5d07yxl1g0d6naqsnsyrnnh-linux-7.3.10-cubiea5e.config-aarch64-unknown-linux-gnu",
+    "attributes": {
+      "src": "/nix/store/44jdavpvbmnf741j3riwkdlq8c9ma9x6-linux-7.3.10.tar.xz",
+      "patches": [],
+      "postPatch": "patchShebangs scripts\nfor file in $(find arch -name install.sh); do\n  patchShebangs \"$file\"\ndone\n"
+    }
+  },
+  {
+    "variant": "vanilla-7_3_11",
+    "derivation": "/nix/store/x0z4klcfwrpnwc95gc6dc142w3scy9cx-linux-aarch64-unknown-linux-gnu-7.3.11.drv",
+    "config": "/nix/store/2qrm695jz17chpw0c0yglhyfwz7qc524-linux-7.3.11-cubiea5e.config-aarch64-unknown-linux-gnu",
+    "attributes": {
+      "src": "/nix/store/1041b2n8gfi54fk6qlc6384qs8764rv5-linux-7.3.11.tar.xz",
+      "patches": [],
+      "postPatch": "patchShebangs scripts\nfor file in $(find arch -name install.sh); do\n  patchShebangs \"$file\"\ndone\n"
+    }
+  },
+  {
+    "variant": "revert-7_3_11",
+    "derivation": "/nix/store/i2xv7gphv30nlfhgpsb4rgshjxdqnr6p-linux-aarch64-unknown-linux-gnu-7.3.11.drv",
+    "config": "/nix/store/2qrm695jz17chpw0c0yglhyfwz7qc524-linux-7.3.11-cubiea5e.config-aarch64-unknown-linux-gnu",
+    "attributes": {
+      "src": "/nix/store/1041b2n8gfi54fk6qlc6384qs8764rv5-linux-7.3.11.tar.xz",
+      "patches": [
+        "/nix/store/h510a2cl5z5jbcgrqkcs9llmp1cmg2z4-revert-e7876aa.patch"
+      ],
+      "postPatch": "patchShebangs scripts\nfor file in $(find arch -name install.sh); do\n  patchShebangs \"$file\"\ndone\n"
+    }
+  }
+]

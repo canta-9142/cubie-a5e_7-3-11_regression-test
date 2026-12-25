@@ -1,0 +1,13 @@
+vanilla-7_3_10
+Running phase: patchPhase
+Running phase: configurePhase
+
+vanilla-7_3_11
+Running phase: patchPhase
+Running phase: configurePhase
+
+revert-7_3_11
+Running phase: patchPhase
+applying patch /nix/store/h510a2cl5z5jbcgrqkcs9llmp1cmg2z4-revert-e7876aa.patch
+patching file arch/arm64/boot/dts/allwinner/sun55i-a523.dtsi
+Running phase: configurePhase
