@@ -219,3 +219,13 @@ comparing releases. The SD card-detect GPIO uses the affected PIO controller.
 Repeating the comparison with USB storage removes that dependency from the
 root filesystem path. Consider kernel netconsole for a separate diagnostic
 run if the Ethernet link works and the persistent journal is insufficient.
+
+## License
+
+The original Nix configuration and documentation are available under the
+[MIT License](LICENSE). Copyright (c) 2026 Kanta Imai.
+
+The [revert patch](hosts/cubiea5e-regression/revert-e7876aa.patch) includes
+excerpts from the Linux kernel's `sun55i-a523.dtsi`, copyright (C) 2023-2024
+Arm Ltd. The upstream file is dual-licensed under `GPL-2.0-only OR MIT`.
+The included excerpts use the MIT option. [Upstream source and license notice](https://raw.githubusercontent.com/gregkh/linux/v7.3.11/arch/arm64/boot/dts/allwinner/sun55i-a523.dtsi)
