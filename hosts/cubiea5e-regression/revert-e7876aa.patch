@@ -1,0 +1,20 @@
+Subject: [PATCH] Revert "arm64: dts: allwinner: a523: drop the PA GPIO interrupt"
+
+This reverts stable commit e7876aaca263bc59982821b2c60f5239976888e5.
+Linux 7.3.11 took the DTS change without the corresponding sunxi pinctrl
+IRQ bank numbering change. Restore the interrupt list expected by the
+7.3 driver so the remaining GPIO IRQs retain their previous positions.
+---
+diff --git a/arch/arm64/boot/dts/allwinner/sun55i-a523.dtsi b/arch/arm64/boot/dts/allwinner/sun55i-a523.dtsi
+--- a/arch/arm64/boot/dts/allwinner/sun55i-a523.dtsi
++++ b/arch/arm64/boot/dts/allwinner/sun55i-a523.dtsi
+@@ -129,7 +129,8 @@
+ 		pio: pinctrl@2000000 {
+ 			compatible = "allwinner,sun55i-a523-pinctrl";
+ 			reg = <0x2000000 0x800>;
+-			interrupts = <GIC_SPI 69 IRQ_TYPE_LEVEL_HIGH>,
++			interrupts = <GIC_SPI 67 IRQ_TYPE_LEVEL_HIGH>,
++				     <GIC_SPI 69 IRQ_TYPE_LEVEL_HIGH>,
+ 				     <GIC_SPI 71 IRQ_TYPE_LEVEL_HIGH>,
+ 				     <GIC_SPI 73 IRQ_TYPE_LEVEL_HIGH>,
+ 				     <GIC_SPI 75 IRQ_TYPE_LEVEL_HIGH>,

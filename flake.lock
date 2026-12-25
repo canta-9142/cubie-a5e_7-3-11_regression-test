@@ -1,0 +1,58 @@
+{
+  "nodes": {
+    "cubiea5e": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791419467,
+        "narHash": "sha256-gi+HsYJ1NYOsTZSl7dwSeI64JiDbCmzvxK8yPHrwNvA=",
+        "owner": "patryk4815",
+        "repo": "nixos-cubie-a5e",
+        "rev": "3e5e5951ef14b9f9686c9d17ffc63415e6df68b3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "patryk4815",
+        "repo": "nixos-cubie-a5e",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst?lastModified=1797460341&rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+      }
+    },
+    "nixpkgs-uboot": {
+      "locked": {
+        "lastModified": 1785858998,
+        "narHash": "sha256-fKCq5jphd6l/Ms6gc3dptkw/TcKLYub9lQE5g6rbbkc=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "04607e1165ac22c5fde6dcc54c9e0b3c0487c555",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "cubiea5e": "cubiea5e",
+        "nixpkgs": "nixpkgs",
+        "nixpkgs-uboot": "nixpkgs-uboot"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
